@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* View Transitions — animação de navegação entre páginas */
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-old(root) {
+  animation: vt-fade-out 0.18s ease-in forwards;
+}
+
+::view-transition-new(root) {
+  animation: vt-fade-in 0.18s ease-out forwards;
+}
+
+@keyframes vt-fade-out {
+  to {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+
+@keyframes vt-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+/* Sidebar links — transição suave */
+::view-transition-old(sidebar),
+::view-transition-new(sidebar) {
+  animation: none;
+}

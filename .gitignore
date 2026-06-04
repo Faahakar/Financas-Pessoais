@@ -1,0 +1,48 @@
+# ─── Dependências ────────────────────────────────────────────────────────────
+node_modules/
+
+# ─── Variáveis de ambiente ───────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# ─── Build NestJS ────────────────────────────────────────────────────────────
+backend/dist/
+backend/tsconfig.build.tsbuildinfo
+
+# ─── Build Next.js ───────────────────────────────────────────────────────────
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+
+# ─── Cache Turbopack / Next ──────────────────────────────────────────────────
+frontend/.turbopack/
+frontend/.cache/
+
+# ─── Logs ────────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ─── OS ──────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── IDEs ────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ─── TypeScript ──────────────────────────────────────────────────────────────
+*.tsbuildinfo
+
+# ─── Misc ────────────────────────────────────────────────────────────────────
+*.local
+.eslintcache
